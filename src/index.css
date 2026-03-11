@@ -1008,3 +1008,46 @@ two
     justify-content: space-between;
   }
 }
+
+/* Login & Dashboard Styles */
+.login-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f85a40 0%, #1a2c79 100%);
+  padding: 20px;
+}
+.login-box {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+}
+.login-box h2 { color: #1a2c79; margin-bottom: 20px; }
+.input-group { margin-bottom: 15px; text-align: left; }
+.input-group label { display: block; margin-bottom: 5px; font-weight: 600; }
+.input-group input { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+.login-btn { width: 100%; padding: 12px; background: #f85a40; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 1.1rem; }
+.toggle-auth { margin-top: 15px; cursor: pointer; color: #1a2c79; font-weight: 600; }
+
+.dashboard-section {
+  background: #f4f7f6;
+  min-height: 100vh;
+  padding: 40px 5%;
+}
+.dashboard-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.logout-btn { background: #e74c3c; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+.dashboard-content { display: grid; grid-template-columns: 350px 1fr; gap: 30px; }
+.add-pet-card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.add-pet-card input { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 5px; }
+.add-pet-card button { width: 100%; padding: 12px; background: #1a2c79; color: white; border: none; border-radius: 5px; cursor: pointer; }
+.pets-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+.pet-card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 5px solid #f85a40; }
+.back-home-btn { margin-top: 30px; padding: 10px 20px; border: none; background: #999; color: white; border-radius: 5px; cursor: pointer; }
+
+@media (max-width: 900px) {
+  .dashboard-content { grid-template-columns: 1fr; }
+}
